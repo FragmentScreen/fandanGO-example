@@ -1,4 +1,4 @@
-# FandanGO - NMR@GUF plugin
+# FandanGO - Example plugin
 
 [![OSV Scanner](https://github.com/FragmentScreen/fandanGO-example/actions/workflows/osv-scanner.yml/badge.svg)](https://github.com/FragmentScreen/fandanGO-example/actions/workflows/osv-scanner.yml)
 
