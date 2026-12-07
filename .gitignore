@@ -1,0 +1,30 @@
+# Local config files
+.env
+plugin.cfg
+
+# Python build files
+venv/
+build/
+dist/
+*.egg
+*.egg-info/
+*.pyc
+__pycache__/
+*.pyo
+
+# Testing cache files
+*.pytest_cache
+
+# Log files
+*.log
+
+# Outputs
+out/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
